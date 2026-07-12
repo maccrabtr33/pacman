@@ -1,0 +1,11 @@
+{
+  "name": "pacman",
+  "version": "1.0.0",
+  "description": "A classic Pacman implementation with a deterministic, testable core.",
+  "type": "module",
+  "scripts": {
+    "test": "node test/core.test.js",
+    "start": "python3 -m http.server 8000"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pac-Man</title>
+  <style>
+    html, body {
+      margin: 0;
+      height: 100%;
+      background: #000;
+      color: #ffe100;
+      font-family: "Courier New", monospace;
+    }
+    body {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      user-select: none;
+    }
+    #game {
+      image-rendering: pixelated;
+      box-shadow: 0 0 24px rgba(33, 33, 222, 0.5);
+      border-radius: 6px;
+    }
+    .hint {
+      font-size: 13px;
+      color: #9a9aff;
+      letter-spacing: 1px;
+    }
+    .hint b { color: #ffe100; }
+  </style>
+</head>
+<body>
+  <canvas id="game"></canvas>
+  <div class="hint">
+    <b>ENTER</b> start &nbsp;·&nbsp; <b>←↑↓→ / WASD</b> move &nbsp;·&nbsp;
+    <b>P</b> pause &nbsp;·&nbsp; <b>M</b> mute
+  </div>
+  <script type="module" src="./platform/main.js"></script>
+</body>
+</html>
